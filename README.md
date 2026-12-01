@@ -18,7 +18,7 @@ A TanStack CLI add-on. It adds server-only SMS helpers, a one-time code service 
 
 - TanStack CLI (`@tanstack/cli`), React, file-router mode
 - Node.js 20 or later
-- A kwtSMS account (free test account, no papers): https://www.kwtsms.com/cportal/signup/
+- A kwtSMS account (free test account, no papers): https://www.kwtsms.com/cportal/signup/?utm_source=tanstack&utm_medium=readme&utm_campaign=integrations
 
 ## Installation
 
